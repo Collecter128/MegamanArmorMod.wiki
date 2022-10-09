@@ -14,6 +14,8 @@ Titanium X is made with lapis and ceratanium and is used to make the X, Sigma, Z
 With certain dye, the recipe changes, with sigma requiring 4 different colors: Lime, Brown, Pink, and Black.
 
 Some armor requires adding something to other armor, like adding special steel to X armor to make the First armor.
+Special Steel is made from titanium x and Glowstone
+R Can is made from sugar and redstone.
 
 There is a Buster, but it works more like a bow, but the shots fly straight. It requires 2 titanium x and a bow.
 
