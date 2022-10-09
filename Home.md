@@ -6,9 +6,6 @@ Please not that some items are not available in survival mode, so you may need t
 
 A few things of note:
 
-Ceratanium Ore spawns deep about 0y to 20y. Around where you see redstone.
+Ceratanium Ore spawns deep about 0y to 20y. Around where you see redstone. It is the main ore of the mod and most things in the mod are made from it, directly or indirectly.
 
-Armor customizers do not have recipes yet, but that might change. 
-To use an armor customizer, put on the desired armor that works with them, and right click it.
-The Random Customizer works differently on uncustomized armor. It is a bit more random
-The negative randomizer only works with armor that has already been changed.
+The Two main things in this mod are Armor, and Armor Customizers. Armor can be crafted a variety of ways so something like Just Enough Items is recommended. Armor Customizers are gotten from a lucky block and change the colors of the armor to whatever the customizer represents! Most armor Customizers are based off the special weapons or forms characters in the X series can take, while others represent the characters themselves. Lucky Blocks are crafted from two Ceratanium.
