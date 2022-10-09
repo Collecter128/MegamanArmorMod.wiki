@@ -1,0 +1,1 @@
+Most of the decorative blocks in the mod come from Megaman Legends. I chose the random ruins you find along the island for the appearance of these. You may notice these textures somewhere in the ruins. At the time of writing this I only have a few, however it is possible there may be more by the time you are reading it!
