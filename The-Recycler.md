@@ -1,0 +1,1 @@
+The Recycler is made from Iron, pistons, and a furnace. It basically recycles old/duplicate armor customizers into fresh ceratanium ingots. You lose about half the material, but if you trying to collect everything this block will help greatly.
